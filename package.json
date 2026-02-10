@@ -1,0 +1,32 @@
+{
+  "name": "idea-islands-dark-plus",
+  "displayName": "idea islands dark ++",
+  "description": "A beautiful dark color theme for VS Code",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "idea islands dark ++",
+        "uiTheme": "vs-dark",
+        "path": "./themes/idea-islands-dark-plus-color-theme.json"
+      }
+    ]
+  },
+  "publisher": "idea-islands-dark-plus",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/idea-islands-dark-plus"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "color-theme"
+  ]
+}
